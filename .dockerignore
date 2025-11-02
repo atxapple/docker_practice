@@ -1,0 +1,51 @@
+# .dockerignore - Files to EXCLUDE from Docker image builds
+# Similar to .gitignore, but for Docker
+# These files won't be copied into the container, making the image smaller and builds faster
+
+# Git files - no need for version control inside containers
+.git
+.gitignore
+.gitattributes
+
+# Python cache and compiled files - these are system-specific
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments - we install packages fresh in the container
+venv/
+env/
+ENV/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Documentation and markdown files
+README.md
+*.md
+docs/
+
+# Docker files themselves - no need to include these in the image
+Dockerfile
+.dockerignore
+docker-compose.yml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Testing files
+tests/
+*.test
+.pytest_cache/
+
+# CI/CD files
+.github/
+.gitlab-ci.yml

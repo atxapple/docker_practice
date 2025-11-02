@@ -1,0 +1,11 @@
+# Python dependencies for the Flask web server
+# This file tells Docker which Python packages to install
+
+# Flask - The web framework
+# Version 3.0.0 is stable and well-tested
+Flask==3.0.0
+
+# Gunicorn - Production-grade WSGI HTTP Server
+# We'll use this instead of Flask's built-in server in production
+# It's more robust and can handle multiple requests efficiently
+gunicorn==21.2.0
